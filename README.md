@@ -20,8 +20,8 @@ Next.js(웹 화면을 만드는 도구)로 만들고 Vercel에 배포했습니�
 
 | 부분 | 만든 도구 | 쓴 프롬프트 | 사람이 결정한 것 |
 | --- | --- | --- | --- |
-| 첫 화면 | Claude Code | [`prompts/케이스.md`](prompts/케이스.md), [`brand.md`](brand.md) | 지원 직군, 사이트 소개서라는 방향 |
-| 케이스 글 | Claude Code | [`prompts/케이스.md`](prompts/케이스.md) | 넣을 프로젝트 |
+| 첫 화면 | Claude Code | [`prompts/케이스.md`](prompts/케이스.md), [`brand.md`](brand.md) | 지원 직군, 사이트 소개서라는 방향, 한 줄 소개와 강점 3개 |
+| 케이스 글 | Claude Code | [`prompts/케이스.md`](prompts/케이스.md) | 넣을 프로젝트, 이음의 지도 제안 이야기 |
 | 디자인 규칙 | Claude Code | [`DESIGN.md`](DESIGN.md) | 최종 확인 |
 | 휴대폰 화면 | Claude Code, Playwright(화면을 자동으로 찍는 도구) | [`prompts/화면점검.md`](prompts/화면점검.md) | 최종 확인 |
 
