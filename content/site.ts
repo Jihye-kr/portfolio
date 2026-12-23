@@ -1,7 +1,7 @@
 export const site = {
   name: "김지혜",
   role: "프론트엔드 개발자",
-  intro: "필요한 순간에 필요한 답이 바로 보이는 화면을 만듭니다.",
+  intro: "사용자의 니즈를 눈에 보이는 화면으로 바꾸는 프론트엔드 개발자입니다.",
   email: "jihyeg29@gmail.com",
   github: "https://github.com/Jihye-kr",
   repo: "https://github.com/Jihye-kr/portfolio",
@@ -9,22 +9,22 @@ export const site = {
 
 export const strengths = [
   {
-    title: "사용자의 문제에서 시작하기",
-    proof: "외국인 29명의 설문과 인터뷰에서 나온 문제를 지도 화면으로 풀었습니다.",
-    from: "이음",
-    slug: "ieum",
+    title: "사용자 환경에 맞춘 문제 해결",
+    proof: "제출에 실패한 급식실 설문 응답을 기기에 보관했다가 다시 보내도록 바꿨습니다.",
+    from: "EZ System",
+    href: "/#about",
   },
   {
-    title: "원인을 찾아 요청 줄이기",
-    proof: "글자마다 나가던 검색 요청을 묶어 9번에서 1번으로 줄였습니다.",
+    title: "숫자로 확인하는 개선",
+    proof: "글자마다 나가던 검색 요청을 묶었습니다. 같은 동작을 재현해 세어 보니 9번이 1번으로 줄었습니다.",
     from: "이음",
-    slug: "ieum",
+    href: "/work/ieum",
   },
   {
-    title: "계산을 테스트로 확인하기",
+    title: "빠르게 만들고 테스트로 확인하기",
     proof: "출발 시각 계산을 화면과 나누고, 자동 테스트 86개로 확인했습니다.",
     from: "LeGo",
-    slug: "lego",
+    href: "/work/lego",
   },
 ];
 

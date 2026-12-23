@@ -9,7 +9,7 @@ export default function Home() {
       <section className="hero">
         <div className="wrap">
           <p className="hero-who">
-            {site.name}, {site.role}의 사이트 소개서
+            {site.name}의 사이트 소개서
           </p>
           <h1>{site.intro}</h1>
           <ul className="strengths">
@@ -17,7 +17,7 @@ export default function Home() {
               <li key={s.title}>
                 <h2>{s.title}</h2>
                 <p>{s.proof}</p>
-                <Link href={`/work/${s.slug}`}>{s.from} 보기</Link>
+                <Link href={s.href}>{s.from} 보기</Link>
               </li>
             ))}
           </ul>
