@@ -2,12 +2,12 @@
 
 프론트엔드 개발자 김지혜를 만든 사이트를 소개하는 사이트 소개서입니다.
 
-**사이트:** https://jihye-portfolio.vercel.app
+**사이트:** https://jihye-portfolio-ecru.vercel.app
 
 ## 무엇이 있나
 
 - 첫 화면: 한 줄 소개, 대표 역량 3개, 프로젝트 카드 3개, 소개, 연락처
-- 케이스 2개: [이음](https://jihye-portfolio.vercel.app/work/ieum), [LeGo](https://jihye-portfolio.vercel.app/work/lego)
+- 케이스 2개: [이음](https://jihye-portfolio-ecru.vercel.app/work/ieum), [LeGo](https://jihye-portfolio-ecru.vercel.app/work/lego)
 - 세 번째 칸은 최종 프로젝트 자리로 비워 두었습니다.
 
 ## 만든 방법
